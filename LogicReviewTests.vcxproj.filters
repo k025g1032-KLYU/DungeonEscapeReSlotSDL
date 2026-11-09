@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\tests\logic_review.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\ActionCommandInvoker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\AdventureLogLocalizer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\AdventureLogWriter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\AdventureTextCatalog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\AudioManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\BattleManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\Dungeon.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\EnemyAnimationController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\EventManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\GameActionCommands.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\GameConfig.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\GamePhase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\GamePresentation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\GamePresentationModelBuilder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\GameScene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\InputManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\Iscene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\LeverAnimationController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\LogLanguage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\Novice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\Player.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\ReelAnimationController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\ResultScene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\SceneManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\ScreenEffectController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\TitleScene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\UIResourceManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{86C817E6-C52C-323A-86BF-C4922EB5F8DC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

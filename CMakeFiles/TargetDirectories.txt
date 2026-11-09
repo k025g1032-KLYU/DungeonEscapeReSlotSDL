@@ -1,0 +1,12 @@
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/DungeonEscapeReSlotSDL.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/LogicReviewTests.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/ConfigTests.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/AdapterTests.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/RUN_TESTS.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/ALL_BUILD.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/ZERO_CHECK.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/vendor/SDL/CMakeFiles/SDL3-shared.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/vendor/SDL/CMakeFiles/SDL3_test.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/vendor/SDL/CMakeFiles/SDL_uclibc.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/vendor/SDL/CMakeFiles/RUN_TESTS.dir
+G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/vendor/SDL/CMakeFiles/ALL_BUILD.dir

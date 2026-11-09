@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_assert.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_common.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_compare.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_crc32.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_font.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_fuzzer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_harness.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_log.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_md5.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_memory.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\test\SDL_test_internal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{E3867A75-2F79-3E75-9CC6-9E00D856F285}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{86C817E6-C52C-323A-86BF-C4922EB5F8DC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

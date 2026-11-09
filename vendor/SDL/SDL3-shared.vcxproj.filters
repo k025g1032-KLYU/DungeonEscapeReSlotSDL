@@ -1,0 +1,1922 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\CMakeFiles\SDL3-shared.dir\cmake_pch.cxx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\CMakeFiles\SDL3-shared.dir\cmake_pch.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_assert.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_error.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_guid.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_hashtable.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_hints.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_list.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_log.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_properties.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_utils.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\atomic\SDL_atomic.c">
+      <Filter>src\atomic</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\atomic\SDL_spinlock.c">
+      <Filter>src\atomic</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audio.c">
+      <Filter>src\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audiocvt.c">
+      <Filter>src\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audiodev.c">
+      <Filter>src\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audioqueue.c">
+      <Filter>src\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audioresample.c">
+      <Filter>src\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audiotypecvt.c">
+      <Filter>src\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_mixer.c">
+      <Filter>src\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_wave.c">
+      <Filter>src\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\camera\SDL_camera.c">
+      <Filter>src\camera</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\SDL_core_unsupported.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\cpuinfo\SDL_cpuinfo.c">
+      <Filter>src\cpuinfo</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\dynapi\SDL_dynapi.c">
+      <Filter>src\dynapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_categories.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_clipboardevents.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_displayevents.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_dropevents.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_events.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_eventwatch.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_keyboard.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_keymap.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_keysym_to_keycode.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_keysym_to_scancode.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_mouse.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_pen.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_quit.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_scancode_tables.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_touch.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_windowevents.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\imKStoUCS.c">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\filesystem\SDL_filesystem.c">
+      <Filter>src\filesystem</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\gpu\SDL_gpu.c">
+      <Filter>src\gpu</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\haptic\SDL_haptic.c">
+      <Filter>src\haptic</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\hidapi\SDL_hidapi.c">
+      <Filter>src\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\io\SDL_asyncio.c">
+      <Filter>src\io</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\io\SDL_iostream.c">
+      <Filter>src\io</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\io\generic\SDL_asyncio_generic.c">
+      <Filter>src\io\generic</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\SDL_gamepad.c">
+      <Filter>src\joystick</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\SDL_joystick.c">
+      <Filter>src\joystick</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\SDL_steam_virtual_gamepad.c">
+      <Filter>src\joystick</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\controller_type.c">
+      <Filter>src\joystick</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\locale\SDL_locale.c">
+      <Filter>src\locale</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\main\SDL_main_callbacks.c">
+      <Filter>src\main</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\main\SDL_runapp.c">
+      <Filter>src\main</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\misc\SDL_libusb.c">
+      <Filter>src\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\misc\SDL_url.c">
+      <Filter>src\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\power\SDL_power.c">
+      <Filter>src\power</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\SDL_render.c">
+      <Filter>src\render</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\SDL_render_unsupported.c">
+      <Filter>src\render</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\SDL_yuv_sw.c">
+      <Filter>src\render</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d\SDL_render_d3d.c">
+      <Filter>src\render\direct3d</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d\SDL_shaders_d3d.c">
+      <Filter>src\render\direct3d</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d11\SDL_render_d3d11.c">
+      <Filter>src\render\direct3d11</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d11\SDL_shaders_d3d11.c">
+      <Filter>src\render\direct3d11</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\SDL_render_d3d12.c">
+      <Filter>src\render\direct3d12</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\SDL_shaders_d3d12.c">
+      <Filter>src\render\direct3d12</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\gpu\SDL_pipeline_gpu.c">
+      <Filter>src\render\gpu</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\gpu\SDL_render_gpu.c">
+      <Filter>src\render\gpu</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\gpu\SDL_shaders_gpu.c">
+      <Filter>src\render\gpu</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\ngage\SDL_render_ngage.c">
+      <Filter>src\render\ngage</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\opengl\SDL_render_gl.c">
+      <Filter>src\render\opengl</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\opengl\SDL_shaders_gl.c">
+      <Filter>src\render\opengl</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\opengles2\SDL_render_gles2.c">
+      <Filter>src\render\opengles2</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\opengles2\SDL_shaders_gles2.c">
+      <Filter>src\render\opengles2</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\ps2\SDL_render_ps2.c">
+      <Filter>src\render\ps2</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\psp\SDL_render_psp.c">
+      <Filter>src\render\psp</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_blendfillrect.c">
+      <Filter>src\render\software</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_blendline.c">
+      <Filter>src\render\software</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_blendpoint.c">
+      <Filter>src\render\software</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_drawline.c">
+      <Filter>src\render\software</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_drawpoint.c">
+      <Filter>src\render\software</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_render_sw.c">
+      <Filter>src\render\software</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_triangle.c">
+      <Filter>src\render\software</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vitagxm\SDL_render_vita_gxm.c">
+      <Filter>src\render\vitagxm</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vitagxm\SDL_render_vita_gxm_memory.c">
+      <Filter>src\render\vitagxm</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vitagxm\SDL_render_vita_gxm_tools.c">
+      <Filter>src\render\vitagxm</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vulkan\SDL_render_vulkan.c">
+      <Filter>src\render\vulkan</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vulkan\SDL_shaders_vulkan.c">
+      <Filter>src\render\vulkan</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\sensor\SDL_sensor.c">
+      <Filter>src\sensor</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_crc16.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_crc32.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_getenv.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_iconv.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_malloc.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_memcpy.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_memmove.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_memset.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_mslibc.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_murmur3.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_qsort.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_random.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_stdlib.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_string.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_strtokr.c">
+      <Filter>src\stdlib</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\storage\SDL_storage.c">
+      <Filter>src\storage</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\SDL_thread.c">
+      <Filter>src\thread</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\time\SDL_time.c">
+      <Filter>src\time</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\timer\SDL_timer.c">
+      <Filter>src\timer</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_RLEaccel.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit_0.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit_1.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit_A.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit_N.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit_auto.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit_copy.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit_slow.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_bmp.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_clipboard.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_egl.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_fillrect.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_pixels.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_rect.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_rotate.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_stb.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_stretch.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_surface.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_video.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_video_unsupported.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_vulkan_utils.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_yuv.c">
+      <Filter>src\video</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_lsx.c">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_sse.c">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_std.c">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\dummy\SDL_dummyaudio.c">
+      <Filter>src\audio\dummy</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\disk\SDL_diskaudio.c">
+      <Filter>src\audio\disk</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\camera\dummy\SDL_camera_dummy.c">
+      <Filter>src\camera\dummy</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\virtual\SDL_virtualjoystick.c">
+      <Filter>src\joystick\virtual</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\dummy\SDL_nullevents.c">
+      <Filter>src\video\dummy</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\dummy\SDL_nullframebuffer.c">
+      <Filter>src\video\dummy</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\dummy\SDL_nullvideo.c">
+      <Filter>src\video\dummy</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_gameinput.cpp">
+      <Filter>src\core\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_hid.c">
+      <Filter>src\core\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_immdevice.c">
+      <Filter>src\core\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_windows.c">
+      <Filter>src\core\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_xinput.c">
+      <Filter>src\core\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\pch.c">
+      <Filter>src\core\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\pch_cpp.cpp">
+      <Filter>src\core\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\main\windows\SDL_sysmain_runapp.c">
+      <Filter>src\main\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\io\windows\SDL_asyncio_windows_ioring.c">
+      <Filter>src\io\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\misc\windows\SDL_sysurl.c">
+      <Filter>src\misc\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\directsound\SDL_directsound.c">
+      <Filter>src\audio\directsound</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\wasapi\SDL_wasapi.c">
+      <Filter>src\audio\wasapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsclipboard.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsevents.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsframebuffer.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsgameinput.cpp">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowskeyboard.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsmessagebox.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsmodes.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsmouse.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsopengl.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsopengles.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsrawinput.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsshape.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsvideo.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsvulkan.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowswindow.c">
+      <Filter>src\video\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\generic\SDL_syscond.c">
+      <Filter>src\thread\generic</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\generic\SDL_sysrwlock.c">
+      <Filter>src\thread\generic</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\windows\SDL_syscond_cv.c">
+      <Filter>src\thread\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\windows\SDL_sysmutex.c">
+      <Filter>src\thread\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\windows\SDL_sysrwlock_srw.c">
+      <Filter>src\thread\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\windows\SDL_syssem.c">
+      <Filter>src\thread\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\windows\SDL_systhread.c">
+      <Filter>src\thread\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\windows\SDL_systls.c">
+      <Filter>src\thread\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\sensor\windows\SDL_windowssensor.c">
+      <Filter>src\sensor\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\power\windows\SDL_syspower.c">
+      <Filter>src\power\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\locale\windows\SDL_syslocale.c">
+      <Filter>src\locale\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\filesystem\windows\SDL_sysfilesystem.c">
+      <Filter>src\filesystem\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\filesystem\windows\SDL_sysfsops.c">
+      <Filter>src\filesystem\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\storage\generic\SDL_genericstorage.c">
+      <Filter>src\storage\generic</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\storage\steam\SDL_steamstorage.c">
+      <Filter>src\storage\steam</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\time\windows\SDL_systime.c">
+      <Filter>src\time\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\timer\windows\SDL_systimer.c">
+      <Filter>src\timer\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\loadso\windows\SDL_sysloadso.c">
+      <Filter>src\loadso\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\tray\windows\SDL_tray.c">
+      <Filter>src\tray\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_8bitdo.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_combined.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_flydigi.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_gamecube.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_gip.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_lg4ff.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_luna.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_ps3.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_ps4.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_ps5.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_rumble.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_shield.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_sinput.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_stadia.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_steam.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_steam_hori.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_steam_triton.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_steamdeck.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_switch.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_switch2.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_wii.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_xbox360.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_xbox360w.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_xboxone.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapi_zuiki.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_hidapijoystick.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\hidapi\SDL_report_descriptor.c">
+      <Filter>src\joystick\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\haptic\hidapi\SDL_hidapihaptic.c">
+      <Filter>src\haptic\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\haptic\hidapi\SDL_hidapihaptic_lg4ff.c">
+      <Filter>src\haptic\hidapi</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\windows\SDL_dinputjoystick.c">
+      <Filter>src\joystick\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\windows\SDL_rawinputjoystick.c">
+      <Filter>src\joystick\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\windows\SDL_windows_gaming_input.c">
+      <Filter>src\joystick\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\windows\SDL_windowsjoystick.c">
+      <Filter>src\joystick\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\windows\SDL_xinputjoystick.c">
+      <Filter>src\joystick\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\gdk\SDL_gameinputjoystick.cpp">
+      <Filter>src\joystick\gdk</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\haptic\windows\SDL_dinputhaptic.c">
+      <Filter>src\haptic\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\haptic\windows\SDL_windowshaptic.c">
+      <Filter>src\haptic\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\camera\mediafoundation\SDL_camera_mediafoundation.c">
+      <Filter>src\camera\mediafoundation</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\dialog\SDL_dialog.c">
+      <Filter>src\dialog</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\dialog\SDL_dialog_utils.c">
+      <Filter>src\dialog</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\dialog\windows\SDL_windowsdialog.c">
+      <Filter>src\dialog\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\process\SDL_process.c">
+      <Filter>src\process</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\process\windows\SDL_windowsprocess.c">
+      <Filter>src\process\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenevents.c">
+      <Filter>src\video\offscreen</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenframebuffer.c">
+      <Filter>src\video\offscreen</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenopengles.c">
+      <Filter>src\video\offscreen</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenvideo.c">
+      <Filter>src\video\offscreen</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenvulkan.c">
+      <Filter>src\video\offscreen</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenwindow.c">
+      <Filter>src\video\offscreen</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\tray\SDL_tray_utils.c">
+      <Filter>src\tray</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\gpu\d3d12\SDL_gpu_d3d12.c">
+      <Filter>src\gpu\d3d12</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\gpu\vulkan\SDL_gpu_vulkan.c">
+      <Filter>src\gpu\vulkan</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\main\generic\SDL_sysmain_callbacks.c">
+      <Filter>src\main\generic</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_assert_c.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_error_c.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_hashtable.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_hints_c.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_internal.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_list.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_log_c.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_properties_c.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\SDL_utils_c.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audio_c.h">
+      <Filter>src\audio</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audio_channel_converters.h">
+      <Filter>src\audio</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audiodev_c.h">
+      <Filter>src\audio</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audioqueue.h">
+      <Filter>src\audio</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_audioresample.h">
+      <Filter>src\audio</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_sysaudio.h">
+      <Filter>src\audio</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\SDL_wave.h">
+      <Filter>src\audio</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\camera\SDL_camera_c.h">
+      <Filter>src\camera</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\camera\SDL_syscamera.h">
+      <Filter>src\camera</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\SDL_core_unsupported.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\cpuinfo\SDL_cpuinfo_c.h">
+      <Filter>src\cpuinfo</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\dynapi\SDL_dynapi.h">
+      <Filter>src\dynapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\dynapi\SDL_dynapi_overrides.h">
+      <Filter>src\dynapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\dynapi\SDL_dynapi_procs.h">
+      <Filter>src\dynapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\dynapi\SDL_dynapi_unsupported.h">
+      <Filter>src\dynapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_categories_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_clipboardevents_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_displayevents_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_dropevents_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_events_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_eventwatch_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_keyboard_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_keymap_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_keysym_to_keycode_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_keysym_to_scancode_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_mouse_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_pen_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_scancode_tables_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_touch_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\SDL_windowevents_c.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\blank_cursor.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\default_cursor.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\imKStoUCS.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\scancodes_darwin.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\scancodes_linux.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\scancodes_windows.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\events\scancodes_xfree86.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\filesystem\SDL_filesystem_c.h">
+      <Filter>src\filesystem</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\filesystem\SDL_sysfilesystem.h">
+      <Filter>src\filesystem</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\gpu\SDL_sysgpu.h">
+      <Filter>src\gpu</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\haptic\SDL_haptic_c.h">
+      <Filter>src\haptic</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\haptic\SDL_syshaptic.h">
+      <Filter>src\haptic</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\hidapi\SDL_hidapi_android.h">
+      <Filter>src\hidapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\hidapi\SDL_hidapi_c.h">
+      <Filter>src\hidapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\hidapi\SDL_hidapi_ios.h">
+      <Filter>src\hidapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\hidapi\SDL_hidapi_libusb.h">
+      <Filter>src\hidapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\hidapi\SDL_hidapi_linux.h">
+      <Filter>src\hidapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\hidapi\SDL_hidapi_mac.h">
+      <Filter>src\hidapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\hidapi\SDL_hidapi_netbsd.h">
+      <Filter>src\hidapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\hidapi\SDL_hidapi_steamxbox.h">
+      <Filter>src\hidapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\hidapi\SDL_hidapi_windows.h">
+      <Filter>src\hidapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\io\SDL_asyncio_c.h">
+      <Filter>src\io</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\io\SDL_iostream_c.h">
+      <Filter>src\io</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\io\SDL_sysasyncio.h">
+      <Filter>src\io</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\SDL_gamepad_c.h">
+      <Filter>src\joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\SDL_gamepad_db.h">
+      <Filter>src\joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\SDL_joystick_c.h">
+      <Filter>src\joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\SDL_steam_virtual_gamepad.h">
+      <Filter>src\joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\SDL_sysjoystick.h">
+      <Filter>src\joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\controller_list.h">
+      <Filter>src\joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\controller_type.h">
+      <Filter>src\joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\usb_ids.h">
+      <Filter>src\joystick</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\locale\SDL_syslocale.h">
+      <Filter>src\locale</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\main\SDL_main_callbacks.h">
+      <Filter>src\main</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\misc\SDL_libusb.h">
+      <Filter>src\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\misc\SDL_sysurl.h">
+      <Filter>src\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\power\SDL_syspower.h">
+      <Filter>src\power</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\SDL_d3dmath.h">
+      <Filter>src\render</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\SDL_render_debug_font.h">
+      <Filter>src\render</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\SDL_sysrender.h">
+      <Filter>src\render</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\SDL_yuv_sw_c.h">
+      <Filter>src\render</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d\D3D9_PixelShader_Palette.h">
+      <Filter>src\render\direct3d</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d\D3D9_PixelShader_Palette_Linear.h">
+      <Filter>src\render\direct3d</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d\D3D9_PixelShader_Palette_Nearest.h">
+      <Filter>src\render\direct3d</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d\D3D9_PixelShader_YUV.h">
+      <Filter>src\render\direct3d</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d\SDL_shaders_d3d.h">
+      <Filter>src\render\direct3d</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d11\D3D11_PixelShader_Advanced.h">
+      <Filter>src\render\direct3d11</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d11\D3D11_PixelShader_Colors.h">
+      <Filter>src\render\direct3d11</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d11\D3D11_PixelShader_Textures.h">
+      <Filter>src\render\direct3d11</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d11\D3D11_VertexShader.h">
+      <Filter>src\render\direct3d11</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d11\SDL_shaders_d3d11.h">
+      <Filter>src\render\direct3d11</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\D3D12_PixelShader_Advanced.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\D3D12_PixelShader_Colors.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\D3D12_PixelShader_Textures.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\D3D12_RootSig_Advanced.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\D3D12_RootSig_Color.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\D3D12_RootSig_Texture.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\D3D12_VertexShader_Advanced.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\D3D12_VertexShader_Color.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\D3D12_VertexShader_Texture.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\SDL_render_d3d12_xbox.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\direct3d12\SDL_shaders_d3d12.h">
+      <Filter>src\render\direct3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\gpu\SDL_gpu_util.h">
+      <Filter>src\render\gpu</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\gpu\SDL_pipeline_gpu.h">
+      <Filter>src\render\gpu</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\gpu\SDL_shaders_gpu.h">
+      <Filter>src\render\gpu</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\metal\SDL_shaders_metal_ios.h">
+      <Filter>src\render\metal</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\metal\SDL_shaders_metal_iphonesimulator.h">
+      <Filter>src\render\metal</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\metal\SDL_shaders_metal_macos.h">
+      <Filter>src\render\metal</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\metal\SDL_shaders_metal_tvos.h">
+      <Filter>src\render\metal</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\metal\SDL_shaders_metal_tvsimulator.h">
+      <Filter>src\render\metal</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\ngage\SDL_render_ngage_c.h">
+      <Filter>src\render\ngage</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\opengl\SDL_glfuncs.h">
+      <Filter>src\render\opengl</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\opengl\SDL_shaders_gl.h">
+      <Filter>src\render\opengl</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\opengles2\SDL_gles2funcs.h">
+      <Filter>src\render\opengles2</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\opengles2\SDL_shaders_gles2.h">
+      <Filter>src\render\opengles2</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\psp\SDL_render_psp_c.h">
+      <Filter>src\render\psp</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_blendfillrect.h">
+      <Filter>src\render\software</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_blendline.h">
+      <Filter>src\render\software</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_blendpoint.h">
+      <Filter>src\render\software</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_draw.h">
+      <Filter>src\render\software</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_drawline.h">
+      <Filter>src\render\software</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_drawpoint.h">
+      <Filter>src\render\software</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_render_sw_c.h">
+      <Filter>src\render\software</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\software\SDL_triangle.h">
+      <Filter>src\render\software</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vitagxm\SDL_render_vita_gxm_memory.h">
+      <Filter>src\render\vitagxm</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vitagxm\SDL_render_vita_gxm_shaders.h">
+      <Filter>src\render\vitagxm</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vitagxm\SDL_render_vita_gxm_tools.h">
+      <Filter>src\render\vitagxm</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vitagxm\SDL_render_vita_gxm_types.h">
+      <Filter>src\render\vitagxm</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vulkan\SDL_shaders_vulkan.h">
+      <Filter>src\render\vulkan</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vulkan\VULKAN_PixelShader_Advanced.h">
+      <Filter>src\render\vulkan</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vulkan\VULKAN_PixelShader_Advanced_YUV.h">
+      <Filter>src\render\vulkan</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vulkan\VULKAN_PixelShader_Colors.h">
+      <Filter>src\render\vulkan</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vulkan\VULKAN_PixelShader_Textures.h">
+      <Filter>src\render\vulkan</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vulkan\VULKAN_PixelShader_Textures_YUV.h">
+      <Filter>src\render\vulkan</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\render\vulkan\VULKAN_VertexShader.h">
+      <Filter>src\render\vulkan</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\sensor\SDL_sensor_c.h">
+      <Filter>src\sensor</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\sensor\SDL_syssensor.h">
+      <Filter>src\sensor</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_casefolding.h">
+      <Filter>src\stdlib</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_getenv_c.h">
+      <Filter>src\stdlib</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_sysstdlib.h">
+      <Filter>src\stdlib</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\stdlib\SDL_vacopy.h">
+      <Filter>src\stdlib</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\storage\SDL_sysstorage.h">
+      <Filter>src\storage</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\SDL_systhread.h">
+      <Filter>src\thread</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\SDL_thread_c.h">
+      <Filter>src\thread</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\time\SDL_time_c.h">
+      <Filter>src\time</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\timer\SDL_timer_c.h">
+      <Filter>src\timer</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_RLEaccel_c.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit_auto.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit_copy.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_blit_slow.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_clipboard_c.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_egl_c.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_pixels_c.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_rect_c.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_rect_impl.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_rotate.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_stb_c.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_surface_c.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_sysvideo.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_video_c.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_video_unsupported.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_vulkan_internal.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\SDL_yuv_c.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\miniz.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\stb_image.h">
+      <Filter>src\video</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb.h">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_common.h">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_internal.h">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_lsx.h">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_lsx_func.h">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_sse.h">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_sse_func.h">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_std.h">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\yuv2rgb\yuv_rgb_std_func.h">
+      <Filter>src\video\yuv2rgb</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\dummy\SDL_dummyaudio.h">
+      <Filter>src\audio\dummy</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\disk\SDL_diskaudio.h">
+      <Filter>src\audio\disk</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\virtual\SDL_virtualjoystick_c.h">
+      <Filter>src\joystick\virtual</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\dummy\SDL_nullevents_c.h">
+      <Filter>src\video\dummy</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\dummy\SDL_nullframebuffer_c.h">
+      <Filter>src\video\dummy</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\dummy\SDL_nullvideo.h">
+      <Filter>src\video\dummy</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_directx.h">
+      <Filter>src\core\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_gameinput.h">
+      <Filter>src\core\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_hid.h">
+      <Filter>src\core\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_immdevice.h">
+      <Filter>src\core\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_windows.h">
+      <Filter>src\core\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\SDL_xinput.h">
+      <Filter>src\core\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\directsound\SDL_directsound.h">
+      <Filter>src\audio\directsound</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\audio\wasapi\SDL_wasapi.h">
+      <Filter>src\audio\wasapi</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_msctf.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsclipboard.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsevents.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsframebuffer.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsgameinput.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowskeyboard.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsmessagebox.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsmodes.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsmouse.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsopengl.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsopengles.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsrawinput.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsshape.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsvideo.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowsvulkan.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\SDL_windowswindow.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\windows\wmmsg.h">
+      <Filter>src\video\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\generic\SDL_syscond_c.h">
+      <Filter>src\thread\generic</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\thread\generic\SDL_sysrwlock_c.h">
+      <Filter>src\thread\generic</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\sensor\windows\SDL_windowssensor.h">
+      <Filter>src\sensor\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\storage\steam\SDL_steamstorage_proc.h">
+      <Filter>src\storage\steam</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\windows\SDL_dinputjoystick_c.h">
+      <Filter>src\joystick\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\windows\SDL_rawinputjoystick_c.h">
+      <Filter>src\joystick\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\windows\SDL_windowsjoystick_c.h">
+      <Filter>src\joystick\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\joystick\windows\SDL_xinputjoystick_c.h">
+      <Filter>src\joystick\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\haptic\windows\SDL_dinputhaptic_c.h">
+      <Filter>src\haptic\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\haptic\windows\SDL_windowshaptic_c.h">
+      <Filter>src\haptic\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenevents_c.h">
+      <Filter>src\video\offscreen</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenframebuffer_c.h">
+      <Filter>src\video\offscreen</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenopengles.h">
+      <Filter>src\video\offscreen</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenvideo.h">
+      <Filter>src\video\offscreen</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenvulkan.h">
+      <Filter>src\video\offscreen</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\video\offscreen\SDL_offscreenwindow.h">
+      <Filter>src\video\offscreen</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\gpu\d3d12\D3D12_Blit.h">
+      <Filter>src\gpu\d3d12</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\gpu\vulkan\SDL_gpu_vulkan_vkfuncs.h">
+      <Filter>src\gpu\vulkan</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_assert.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_asyncio.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_atomic.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_audio.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_begin_code.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_bits.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_blendmode.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_camera.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_clipboard.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_close_code.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_copying.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_cpuinfo.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_dialog.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_dlopennote.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_egl.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_endian.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_error.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_events.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_filesystem.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_gamepad.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_gpu.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_guid.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_haptic.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_hidapi.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_hints.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_init.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_intrin.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_iostream.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_joystick.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_keyboard.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_keycode.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_loadso.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_locale.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_log.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_main.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_main_impl.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_messagebox.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_metal.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_misc.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_mouse.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_mutex.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_oldnames.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_opengl.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_opengl_glext.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_opengles.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_opengles2.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_opengles2_gl2.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_opengles2_gl2ext.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_opengles2_gl2platform.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_opengles2_khrplatform.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_pen.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_pixels.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_platform.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_platform_defines.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_power.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_process.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_properties.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_rect.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_render.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_scancode.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_sensor.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_stdinc.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_storage.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_surface.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_system.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_thread.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_time.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_timer.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_touch.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_tray.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_version.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_video.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\include\SDL3\SDL_vulkan.h">
+      <Filter>include\SDL3</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\include-revision\SDL3\SDL_revision.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\CMakeFiles\SDL3-shared.dir\Debug\cmake_pch.h">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\CMakeFiles\SDL3-shared.dir\Debug\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\CMakeFiles\SDL3-shared.dir\Release\cmake_pch.h">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\CMakeFiles\SDL3-shared.dir\Release\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\CMakeFiles\SDL3-shared.dir\MinSizeRel\cmake_pch.h">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\CMakeFiles\SDL3-shared.dir\MinSizeRel\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\CMakeFiles\SDL3-shared.dir\RelWithDebInfo\cmake_pch.h">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\build\vendor\SDL\CMakeFiles\SDL3-shared.dir\RelWithDebInfo\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\vendor\SDL\src\core\windows\version.rc">
+      <Filter>src\core\windows</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{E3867A75-2F79-3E75-9CC6-9E00D856F285}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Precompile Header File">
+      <UniqueIdentifier>{7964B3F1-526A-3286-B89B-A66748E987F2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{86C817E6-C52C-323A-86BF-C4922EB5F8DC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{B88EE3AE-B041-3070-B39C-77771CA08B0F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\SDL3">
+      <UniqueIdentifier>{34903E1C-1D5F-3210-8B94-2C4739C90E78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{ADC1438E-BEF0-3B24-8CE9-3104A1DE7C85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\atomic">
+      <UniqueIdentifier>{87D5B339-1619-3CEC-8480-FE26BAD651F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\audio">
+      <UniqueIdentifier>{EA8C34F3-442E-3020-8DC4-B4B43A0E837C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\audio\directsound">
+      <UniqueIdentifier>{30412728-0786-30B4-8A39-84D71A94B92D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\audio\disk">
+      <UniqueIdentifier>{E5BEEDDE-3068-3E64-9820-A582A50B797D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\audio\dummy">
+      <UniqueIdentifier>{37CE6B12-CB7D-38D9-BE9C-00B0A6F4BAAD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\audio\wasapi">
+      <UniqueIdentifier>{0C132563-F05B-3569-87FF-590AB89F5035}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\camera">
+      <UniqueIdentifier>{B2DDFA0D-ACCF-3F7C-8F65-78B1DB2FC0F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\camera\dummy">
+      <UniqueIdentifier>{7CB377CC-87CD-3E5A-98D8-3D3A8DB80981}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\camera\mediafoundation">
+      <UniqueIdentifier>{EC019B8F-90F9-351A-8C50-0260DAEF7F47}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\core">
+      <UniqueIdentifier>{70EDE179-E657-35F1-9244-F90FCACEFFBE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\core\windows">
+      <UniqueIdentifier>{52B85035-13F5-35A9-8D4F-F85BCA937D4A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\cpuinfo">
+      <UniqueIdentifier>{55146C3D-8632-3FFE-852A-EE5A02AE6321}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\dialog">
+      <UniqueIdentifier>{97311A5A-862B-389B-A000-9D6696D1AC9A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\dialog\windows">
+      <UniqueIdentifier>{38A14B80-1B41-341A-817B-9E3E6A1E60BD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\dynapi">
+      <UniqueIdentifier>{50C5047F-0E45-3E3B-9E5C-0398F1E40395}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\events">
+      <UniqueIdentifier>{5A5770CF-D19E-3F61-8EAA-E401AD2CBBE0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\filesystem">
+      <UniqueIdentifier>{14D8054E-9D4A-3DFC-A998-3B0B0FB698C0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\filesystem\windows">
+      <UniqueIdentifier>{48DB0FC5-146C-3E26-9464-1A3F7CE879C8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gpu">
+      <UniqueIdentifier>{0F52839A-DAC7-3CCB-8768-C4F7E8ABCE07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gpu\d3d12">
+      <UniqueIdentifier>{6AC98DAB-08C9-3140-8018-6BCBB7C367A1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gpu\vulkan">
+      <UniqueIdentifier>{2E15CEDC-4C4B-3610-AFA7-7516755302C0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\haptic">
+      <UniqueIdentifier>{979EA2E9-5417-39A2-8178-8FB5334670F4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\haptic\hidapi">
+      <UniqueIdentifier>{02C73DAF-CDB1-3907-97D4-F71E7F05AABC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\haptic\windows">
+      <UniqueIdentifier>{CD2D15CE-27E6-3CC6-AA44-685C462D8B9A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\hidapi">
+      <UniqueIdentifier>{E0EEBEC3-FA10-3F9A-B59A-ECD2363106A8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\io">
+      <UniqueIdentifier>{0C0B5075-C020-3F05-B6BE-D47809F9ECB2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\io\generic">
+      <UniqueIdentifier>{9DCDB115-4E56-3B8A-8D14-141AFBBC08E5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\io\windows">
+      <UniqueIdentifier>{EFA9A0FA-4440-39CC-BA8E-C7D5D689BE36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\joystick">
+      <UniqueIdentifier>{D628BE67-0EB2-3A11-8449-7B263F3DFC7C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\joystick\gdk">
+      <UniqueIdentifier>{1524A660-10FA-3DF5-A9CC-D4BBFDD94069}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\joystick\hidapi">
+      <UniqueIdentifier>{89886CBA-C29C-33D7-A1A0-41C3B4171ADA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\joystick\virtual">
+      <UniqueIdentifier>{BC9E4D79-479D-3DB2-BD7F-3372953A0E5F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\joystick\windows">
+      <UniqueIdentifier>{B40DF558-09C6-3E06-B1A2-23553FE961A5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\loadso">
+      <UniqueIdentifier>{7A948816-0764-3DBE-BF19-ECBA35DDD7FE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\loadso\windows">
+      <UniqueIdentifier>{063AD2F1-0FF7-38B5-B42A-33C4D1F6E576}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\locale">
+      <UniqueIdentifier>{965E504F-1C44-3BC8-AB1C-F4BC957D429B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\locale\windows">
+      <UniqueIdentifier>{09392898-CD55-3463-860E-E20A3B5F64BA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\main">
+      <UniqueIdentifier>{457778C2-925E-3EAE-AF07-DC5DDCA9554B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\main\generic">
+      <UniqueIdentifier>{C14F4B2F-7A4B-3DC6-A775-94D617DBB680}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\main\windows">
+      <UniqueIdentifier>{74468BF3-A2AA-372B-84DB-D3F774250C81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\misc">
+      <UniqueIdentifier>{EDEBF15E-9077-32E6-8976-2E605E7A14E2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\misc\windows">
+      <UniqueIdentifier>{E2D43CA9-C996-3EC8-BFC6-C792EEF20622}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\power">
+      <UniqueIdentifier>{7C798CA6-43E9-3473-B18E-352A18E5029E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\power\windows">
+      <UniqueIdentifier>{1FF1D55A-318D-300A-90F8-B9C9A6375C6A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\process">
+      <UniqueIdentifier>{EABBA614-215C-32E3-95E8-D705A14F8360}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\process\windows">
+      <UniqueIdentifier>{D50D61C1-E278-32BE-B535-96DD1084D85A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render">
+      <UniqueIdentifier>{FA7E7869-4564-381F-AF2B-2E81E7AB97D1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\direct3d">
+      <UniqueIdentifier>{1F1DD063-5792-3FE6-86A2-736ABF196698}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\direct3d11">
+      <UniqueIdentifier>{30720208-B014-3DBD-A6B6-6E46D164A4C7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\direct3d12">
+      <UniqueIdentifier>{4154F8F7-6842-37F5-B9EC-DF015E3697AD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\gpu">
+      <UniqueIdentifier>{8E0A32B1-F633-32BF-BCA1-C4751AA32F81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\metal">
+      <UniqueIdentifier>{B88863A2-6443-3106-86D9-95284325F107}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\ngage">
+      <UniqueIdentifier>{08FC8DB5-FFC9-3974-BA5F-7D55CECB8C2B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\opengl">
+      <UniqueIdentifier>{569B1A3B-DEEF-3E71-8FCC-A552E6EA5E98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\opengles2">
+      <UniqueIdentifier>{ED41F194-D489-3112-8B96-8F4E6B6AE50B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\ps2">
+      <UniqueIdentifier>{6A683F55-B297-3F98-B908-B50C66CDC7C8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\psp">
+      <UniqueIdentifier>{884C50D8-9B8A-3573-8643-6E4EB5F9506B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\software">
+      <UniqueIdentifier>{7C9D2C4C-97A8-3B21-A851-72EEBB6FB9E6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\vitagxm">
+      <UniqueIdentifier>{3681F85A-24CF-3BD5-A7E3-85D5F81E636B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\vulkan">
+      <UniqueIdentifier>{026819A6-1B72-3B5C-954D-1EA61C6D7D33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\sensor">
+      <UniqueIdentifier>{6F45470A-426E-34EC-BEE4-031FC54FA36B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\sensor\windows">
+      <UniqueIdentifier>{1F0083CF-8F09-35C8-8CF4-436A92A41A21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\stdlib">
+      <UniqueIdentifier>{48C1E6FE-DC82-3140-B2E7-5C0E740ADFA3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\storage">
+      <UniqueIdentifier>{56DF5C18-FA20-30CC-B5F4-2604F7C055CA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\storage\generic">
+      <UniqueIdentifier>{340F9CEE-5E1E-36DE-A799-8EDE5C4E4CF0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\storage\steam">
+      <UniqueIdentifier>{44732FFC-127D-3CE5-A04D-31666B00724A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\thread">
+      <UniqueIdentifier>{CF34E804-B92F-3775-A18F-CE135740AB5E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\thread\generic">
+      <UniqueIdentifier>{B242C2AC-85C6-377A-9AE8-6E6C90F76A25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\thread\windows">
+      <UniqueIdentifier>{928111AB-9434-3680-862E-CC995BC83C0D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\time">
+      <UniqueIdentifier>{599AFBA6-DA9E-349C-8102-6AE20F424380}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\time\windows">
+      <UniqueIdentifier>{1424B7E4-3180-3D90-87FF-591D34B85018}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\timer">
+      <UniqueIdentifier>{94B26D0C-BD7D-3F40-A1DF-C1F02BE756FA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\timer\windows">
+      <UniqueIdentifier>{9BEDE296-F1A1-3DE7-90D0-8E3B44666A3A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\tray">
+      <UniqueIdentifier>{4AD760BC-C800-37E4-9CB6-92C8E8340459}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\tray\windows">
+      <UniqueIdentifier>{6589C21D-10D7-3B1C-A4F0-9A802AFC289D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\video">
+      <UniqueIdentifier>{FBBD6049-9A68-3C74-8B99-449A188505E2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\video\dummy">
+      <UniqueIdentifier>{48D8E000-4E01-3F11-86F9-5FF7A1A62C81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\video\offscreen">
+      <UniqueIdentifier>{6E93F68F-C561-330B-AE99-CFA115933870}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\video\windows">
+      <UniqueIdentifier>{EFE32922-5371-3261-A390-6DFEF9ACB4A6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\video\yuv2rgb">
+      <UniqueIdentifier>{237DF4A8-0434-3E43-B755-10B2A39FA19D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

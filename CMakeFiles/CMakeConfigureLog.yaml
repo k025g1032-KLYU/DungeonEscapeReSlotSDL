@@ -1,0 +1,1245 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+      2026/11/09 12:13:50 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+      
+      繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\3.31.6-msvc6\\CompilerIdC\\CompilerIdC.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+      PrepareForBuild:
+        繝・ぅ繝ｬ繧ｯ繝医Μ "Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+        繝・ぅ繝ｬ繧ｯ繝医Μ "Debug\\CompilerIdC.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+      InitializeBuildStatus:
+        "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\3.31.6-msvc6\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        繝輔ぃ繧､繝ｫ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+        "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+      繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\3.31.6-msvc6\\CompilerIdC\\CompilerIdC.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+      
+      繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+          0 蛟九・隴ｦ蜻・
+          0 繧ｨ繝ｩ繝ｼ
+      
+      邨碁℃譎る俣 00:00:00.80
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/3.31.6-msvc6/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+      2026/11/09 12:13:51 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+      
+      繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\3.31.6-msvc6\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+      PrepareForBuild:
+        繝・ぅ繝ｬ繧ｯ繝医Μ "Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+        繝・ぅ繝ｬ繧ｯ繝医Μ "Debug\\CompilerIdCXX.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+      InitializeBuildStatus:
+        "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\3.31.6-msvc6\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        繝輔ぃ繧､繝ｫ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+        "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+      繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\3.31.6-msvc6\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+      
+      繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+          0 蛟九・隴ｦ蜻・
+          0 繧ｨ繝ｩ繝ｼ
+      
+      邨碁℃譎る俣 00:00:00.55
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/3.31.6-msvc6/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-f3s6jb"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-f3s6jb"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-f3s6jb'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_87804.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:13:53 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-f3s6jb\\cmTC_87804.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_87804.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-f3s6jb\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_87804.dir\\Debug\\cmTC_87804.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_87804.dir\\Debug\\cmTC_87804.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_87804.dir\\Debug\\cmTC_87804.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_87804.dir\\Debug\\\\" /Fd"cmTC_87804.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_87804.dir\\Debug\\\\" /Fd"cmTC_87804.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-f3s6jb\\Debug\\cmTC_87804.exe" /INCREMENTAL /ILK:"cmTC_87804.dir\\Debug\\cmTC_87804.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-f3s6jb/Debug/cmTC_87804.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-f3s6jb/Debug/cmTC_87804.lib" /MACHINE:X64  /machine:x64 cmTC_87804.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_87804.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-f3s6jb\\Debug\\cmTC_87804.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_87804.dir\\Debug\\cmTC_87804.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_87804.dir\\Debug\\cmTC_87804.tlog\\cmTC_87804.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-f3s6jb\\cmTC_87804.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.50
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35219.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-zlt55z"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-zlt55z"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-zlt55z'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_89878.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:13:54 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlt55z\\cmTC_89878.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_89878.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlt55z\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_89878.dir\\Debug\\cmTC_89878.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_89878.dir\\Debug\\cmTC_89878.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_89878.dir\\Debug\\cmTC_89878.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_89878.dir\\Debug\\\\" /Fd"cmTC_89878.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_89878.dir\\Debug\\\\" /Fd"cmTC_89878.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlt55z\\Debug\\cmTC_89878.exe" /INCREMENTAL /ILK:"cmTC_89878.dir\\Debug\\cmTC_89878.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-zlt55z/Debug/cmTC_89878.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-zlt55z/Debug/cmTC_89878.lib" /MACHINE:X64  /machine:x64 cmTC_89878.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_89878.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlt55z\\Debug\\cmTC_89878.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_89878.dir\\Debug\\cmTC_89878.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_89878.dir\\Debug\\cmTC_89878.tlog\\cmTC_89878.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlt55z\\cmTC_89878.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.49
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35219.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "vendor/SDL/cmake/sdlcpu.cmake:97 (try_compile)"
+      - "vendor/SDL/CMakeLists.txt:83 (SDL_DetectTargetCPUArchitectures)"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/vendor/SDL/CMakeFiles/CMakeTmp/SDL_detect_arch/CMakeFiles/CMakeTmp"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/vendor/SDL/CMakeFiles/CMakeTmp/SDL_detect_arch/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "SDL_CPU_CHECK_ALL"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/vendor/SDL/CMakeFiles/CMakeTmp/SDL_detect_arch/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_4c06f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:13:55 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\vendor\\SDL\\CMakeFiles\\CMakeTmp\\SDL_detect_arch\\CMakeFiles\\CMakeTmp\\cmTC_4c06f.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_4c06f.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\vendor\\SDL\\CMakeFiles\\CMakeTmp\\SDL_detect_arch\\CMakeFiles\\CMakeTmp\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_4c06f.dir\\Debug\\cmTC_4c06f.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_4c06f.dir\\Debug\\cmTC_4c06f.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_4c06f.dir\\Debug\\cmTC_4c06f.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_4c06f.dir\\Debug\\\\" /Fd"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\vendor\\SDL\\CMakeFiles\\CMakeTmp\\SDL_detect_arch\\CMakeFiles\\CMakeTmp\\Debug\\cmTC_4c06f.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\vendor\\SDL\\CMakeFiles\\CMakeTmp\\SDL_detect_arch.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_4c06f.dir\\Debug\\\\" /Fd"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\vendor\\SDL\\CMakeFiles\\CMakeTmp\\SDL_detect_arch\\CMakeFiles\\CMakeTmp\\Debug\\cmTC_4c06f.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\vendor\\SDL\\CMakeFiles\\CMakeTmp\\SDL_detect_arch.c"
+          SDL_detect_arch.c
+        Lib:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\Lib.exe /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\vendor\\SDL\\CMakeFiles\\CMakeTmp\\SDL_detect_arch\\CMakeFiles\\CMakeTmp\\Debug\\cmTC_4c06f.lib" /NOLOGO /MACHINE:X64  /machine:x64 cmTC_4c06f.dir\\Debug\\SDL_detect_arch.obj
+          cmTC_4c06f.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\vendor\\SDL\\CMakeFiles\\CMakeTmp\\SDL_detect_arch\\CMakeFiles\\CMakeTmp\\Debug\\cmTC_4c06f.lib
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_4c06f.dir\\Debug\\cmTC_4c06f.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_4c06f.dir\\Debug\\cmTC_4c06f.tlog\\cmTC_4c06f.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\vendor\\SDL\\CMakeFiles\\CMakeTmp\\SDL_detect_arch\\CMakeFiles\\CMakeTmp\\cmTC_4c06f.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.45
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/cmake/PreseedMSVCCache.cmake:3 (check_c_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:438 (SDL_Preseed_CMakeCache)"
+    checks:
+      - "Performing Test CAN_PRESEED"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-aktk2j"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-aktk2j"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "CAN_PRESEED"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-aktk2j'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_dc0b8.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:13:56 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aktk2j\\cmTC_dc0b8.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_dc0b8.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aktk2j\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_dc0b8.dir\\Debug\\cmTC_dc0b8.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_dc0b8.dir\\Debug\\cmTC_dc0b8.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_dc0b8.dir\\Debug\\cmTC_dc0b8.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D CAN_PRESEED /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_dc0b8.dir\\Debug\\\\" /Fd"cmTC_dc0b8.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aktk2j\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D CAN_PRESEED /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_dc0b8.dir\\Debug\\\\" /Fd"cmTC_dc0b8.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aktk2j\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aktk2j\\Debug\\cmTC_dc0b8.exe" /INCREMENTAL /ILK:"cmTC_dc0b8.dir\\Debug\\cmTC_dc0b8.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-aktk2j/Debug/cmTC_dc0b8.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-aktk2j/Debug/cmTC_dc0b8.lib" /MACHINE:X64  /machine:x64 cmTC_dc0b8.dir\\Debug\\src.obj
+          cmTC_dc0b8.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aktk2j\\Debug\\cmTC_dc0b8.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_dc0b8.dir\\Debug\\cmTC_dc0b8.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_dc0b8.dir\\Debug\\cmTC_dc0b8.tlog\\cmTC_dc0b8.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-aktk2j\\cmTC_dc0b8.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.50
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/cmake/sdlcompilers.cmake:180 (check_c_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:710 (check_x86_source_compiles)"
+    checks:
+      - "Performing Test COMPILER_SUPPORTS_MMX"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-mtperf"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-mtperf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORTS_MMX"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-mtperf'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_56e04.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:13:57 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mtperf\\cmTC_56e04.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_56e04.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mtperf\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_56e04.dir\\Debug\\cmTC_56e04.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_56e04.dir\\Debug\\cmTC_56e04.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_56e04.dir\\Debug\\cmTC_56e04.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_MMX /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_56e04.dir\\Debug\\\\" /Fd"cmTC_56e04.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mtperf\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_MMX /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_56e04.dir\\Debug\\\\" /Fd"cmTC_56e04.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mtperf\\src.c"
+          src.c
+        G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mtperf\\src.c(15,25): error C2440: '=': 'int' 縺九ｉ '__m64' 縺ｫ螟画鋤縺ｧ縺阪∪縺帙ｓ縲・[G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mtperf\\cmTC_56e04.vcxproj]
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mtperf\\cmTC_56e04.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′邨ゆｺ・＠縺ｾ縺励◆ -- 螟ｱ謨励\xc2\x80・
+        
+        繝薙Ν繝峨↓螟ｱ謨励＠縺ｾ縺励◆縲・
+        
+        "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mtperf\\cmTC_56e04.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) (1) ->
+        (ClCompile 繧ｿ繝ｼ繧ｲ繝・ヨ) -> 
+          G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mtperf\\src.c(15,25): error C2440: '=': 'int' 縺九ｉ '__m64' 縺ｫ螟画鋤縺ｧ縺阪∪縺帙ｓ縲・[G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mtperf\\cmTC_56e04.vcxproj]
+        
+            0 蛟九・隴ｦ蜻・
+            1 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.35
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/cmake/sdlcompilers.cmake:180 (check_c_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:731 (check_x86_source_compiles)"
+    checks:
+      - "Performing Test COMPILER_SUPPORTS_SSE"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-a7xsnx"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-a7xsnx"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORTS_SSE"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-a7xsnx'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_cc98e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:13:58 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7xsnx\\cmTC_cc98e.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_cc98e.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7xsnx\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_cc98e.dir\\Debug\\cmTC_cc98e.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_cc98e.dir\\Debug\\cmTC_cc98e.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_cc98e.dir\\Debug\\cmTC_cc98e.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_SSE /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_cc98e.dir\\Debug\\\\" /Fd"cmTC_cc98e.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7xsnx\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_SSE /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_cc98e.dir\\Debug\\\\" /Fd"cmTC_cc98e.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7xsnx\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7xsnx\\Debug\\cmTC_cc98e.exe" /INCREMENTAL /ILK:"cmTC_cc98e.dir\\Debug\\cmTC_cc98e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-a7xsnx/Debug/cmTC_cc98e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-a7xsnx/Debug/cmTC_cc98e.lib" /MACHINE:X64  /machine:x64 cmTC_cc98e.dir\\Debug\\src.obj
+          cmTC_cc98e.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7xsnx\\Debug\\cmTC_cc98e.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_cc98e.dir\\Debug\\cmTC_cc98e.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_cc98e.dir\\Debug\\cmTC_cc98e.tlog\\cmTC_cc98e.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7xsnx\\cmTC_cc98e.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.51
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/cmake/sdlcompilers.cmake:180 (check_c_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:752 (check_x86_source_compiles)"
+    checks:
+      - "Performing Test COMPILER_SUPPORTS_SSE2"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-gxvz0q"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-gxvz0q"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORTS_SSE2"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-gxvz0q'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ca450.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:13:59 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gxvz0q\\cmTC_ca450.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_ca450.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gxvz0q\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_ca450.dir\\Debug\\cmTC_ca450.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_ca450.dir\\Debug\\cmTC_ca450.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_ca450.dir\\Debug\\cmTC_ca450.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_SSE2 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_ca450.dir\\Debug\\\\" /Fd"cmTC_ca450.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gxvz0q\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_SSE2 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_ca450.dir\\Debug\\\\" /Fd"cmTC_ca450.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gxvz0q\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gxvz0q\\Debug\\cmTC_ca450.exe" /INCREMENTAL /ILK:"cmTC_ca450.dir\\Debug\\cmTC_ca450.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-gxvz0q/Debug/cmTC_ca450.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-gxvz0q/Debug/cmTC_ca450.lib" /MACHINE:X64  /machine:x64 cmTC_ca450.dir\\Debug\\src.obj
+          cmTC_ca450.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gxvz0q\\Debug\\cmTC_ca450.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_ca450.dir\\Debug\\cmTC_ca450.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_ca450.dir\\Debug\\cmTC_ca450.tlog\\cmTC_ca450.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gxvz0q\\cmTC_ca450.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.52
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/cmake/sdlcompilers.cmake:180 (check_c_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:773 (check_x86_source_compiles)"
+    checks:
+      - "Performing Test COMPILER_SUPPORTS_SSE3"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-a36r7l"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-a36r7l"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORTS_SSE3"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-a36r7l'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_01adf.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:13:59 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a36r7l\\cmTC_01adf.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_01adf.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a36r7l\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_01adf.dir\\Debug\\cmTC_01adf.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_01adf.dir\\Debug\\cmTC_01adf.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_01adf.dir\\Debug\\cmTC_01adf.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_SSE3 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_01adf.dir\\Debug\\\\" /Fd"cmTC_01adf.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a36r7l\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_SSE3 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_01adf.dir\\Debug\\\\" /Fd"cmTC_01adf.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a36r7l\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a36r7l\\Debug\\cmTC_01adf.exe" /INCREMENTAL /ILK:"cmTC_01adf.dir\\Debug\\cmTC_01adf.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-a36r7l/Debug/cmTC_01adf.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-a36r7l/Debug/cmTC_01adf.lib" /MACHINE:X64  /machine:x64 cmTC_01adf.dir\\Debug\\src.obj
+          cmTC_01adf.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a36r7l\\Debug\\cmTC_01adf.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_01adf.dir\\Debug\\cmTC_01adf.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_01adf.dir\\Debug\\cmTC_01adf.tlog\\cmTC_01adf.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a36r7l\\cmTC_01adf.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.50
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/cmake/sdlcompilers.cmake:180 (check_c_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:794 (check_x86_source_compiles)"
+    checks:
+      - "Performing Test COMPILER_SUPPORTS_SSE4_1"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-syxyn4"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-syxyn4"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORTS_SSE4_1"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-syxyn4'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_7e159.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:00 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syxyn4\\cmTC_7e159.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_7e159.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syxyn4\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_7e159.dir\\Debug\\cmTC_7e159.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_7e159.dir\\Debug\\cmTC_7e159.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_7e159.dir\\Debug\\cmTC_7e159.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_SSE4_1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_7e159.dir\\Debug\\\\" /Fd"cmTC_7e159.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syxyn4\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_SSE4_1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_7e159.dir\\Debug\\\\" /Fd"cmTC_7e159.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syxyn4\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syxyn4\\Debug\\cmTC_7e159.exe" /INCREMENTAL /ILK:"cmTC_7e159.dir\\Debug\\cmTC_7e159.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-syxyn4/Debug/cmTC_7e159.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-syxyn4/Debug/cmTC_7e159.lib" /MACHINE:X64  /machine:x64 cmTC_7e159.dir\\Debug\\src.obj
+          cmTC_7e159.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syxyn4\\Debug\\cmTC_7e159.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_7e159.dir\\Debug\\cmTC_7e159.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_7e159.dir\\Debug\\cmTC_7e159.tlog\\cmTC_7e159.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-syxyn4\\cmTC_7e159.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.50
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/cmake/sdlcompilers.cmake:180 (check_c_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:815 (check_x86_source_compiles)"
+    checks:
+      - "Performing Test COMPILER_SUPPORTS_SSE4_2"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-hm0y0h"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-hm0y0h"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORTS_SSE4_2"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-hm0y0h'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_0ab2c.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:01 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hm0y0h\\cmTC_0ab2c.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_0ab2c.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hm0y0h\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_0ab2c.dir\\Debug\\cmTC_0ab2c.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_0ab2c.dir\\Debug\\cmTC_0ab2c.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_0ab2c.dir\\Debug\\cmTC_0ab2c.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_SSE4_2 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_0ab2c.dir\\Debug\\\\" /Fd"cmTC_0ab2c.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hm0y0h\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_SSE4_2 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_0ab2c.dir\\Debug\\\\" /Fd"cmTC_0ab2c.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hm0y0h\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hm0y0h\\Debug\\cmTC_0ab2c.exe" /INCREMENTAL /ILK:"cmTC_0ab2c.dir\\Debug\\cmTC_0ab2c.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-hm0y0h/Debug/cmTC_0ab2c.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-hm0y0h/Debug/cmTC_0ab2c.lib" /MACHINE:X64  /machine:x64 cmTC_0ab2c.dir\\Debug\\src.obj
+          cmTC_0ab2c.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hm0y0h\\Debug\\cmTC_0ab2c.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_0ab2c.dir\\Debug\\cmTC_0ab2c.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_0ab2c.dir\\Debug\\cmTC_0ab2c.tlog\\cmTC_0ab2c.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hm0y0h\\cmTC_0ab2c.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.51
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/cmake/sdlcompilers.cmake:180 (check_c_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:833 (check_x86_source_compiles)"
+    checks:
+      - "Performing Test COMPILER_SUPPORTS_AVX"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-iupzr8"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-iupzr8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORTS_AVX"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-iupzr8'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_8bec1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:02 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iupzr8\\cmTC_8bec1.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_8bec1.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iupzr8\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_8bec1.dir\\Debug\\cmTC_8bec1.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_8bec1.dir\\Debug\\cmTC_8bec1.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_8bec1.dir\\Debug\\cmTC_8bec1.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_AVX /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_8bec1.dir\\Debug\\\\" /Fd"cmTC_8bec1.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iupzr8\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_AVX /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_8bec1.dir\\Debug\\\\" /Fd"cmTC_8bec1.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iupzr8\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iupzr8\\Debug\\cmTC_8bec1.exe" /INCREMENTAL /ILK:"cmTC_8bec1.dir\\Debug\\cmTC_8bec1.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-iupzr8/Debug/cmTC_8bec1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-iupzr8/Debug/cmTC_8bec1.lib" /MACHINE:X64  /machine:x64 cmTC_8bec1.dir\\Debug\\src.obj
+          cmTC_8bec1.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iupzr8\\Debug\\cmTC_8bec1.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_8bec1.dir\\Debug\\cmTC_8bec1.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_8bec1.dir\\Debug\\cmTC_8bec1.tlog\\cmTC_8bec1.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-iupzr8\\cmTC_8bec1.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.51
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/cmake/sdlcompilers.cmake:180 (check_c_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:854 (check_x86_source_compiles)"
+    checks:
+      - "Performing Test COMPILER_SUPPORTS_AVX2"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-kdk3bw"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-kdk3bw"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORTS_AVX2"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-kdk3bw'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_01c58.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:03 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kdk3bw\\cmTC_01c58.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_01c58.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kdk3bw\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_01c58.dir\\Debug\\cmTC_01c58.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_01c58.dir\\Debug\\cmTC_01c58.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_01c58.dir\\Debug\\cmTC_01c58.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_AVX2 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_01c58.dir\\Debug\\\\" /Fd"cmTC_01c58.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kdk3bw\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_AVX2 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_01c58.dir\\Debug\\\\" /Fd"cmTC_01c58.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kdk3bw\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kdk3bw\\Debug\\cmTC_01c58.exe" /INCREMENTAL /ILK:"cmTC_01c58.dir\\Debug\\cmTC_01c58.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-kdk3bw/Debug/cmTC_01c58.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-kdk3bw/Debug/cmTC_01c58.lib" /MACHINE:X64  /machine:x64 cmTC_01c58.dir\\Debug\\src.obj
+          cmTC_01c58.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kdk3bw\\Debug\\cmTC_01c58.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_01c58.dir\\Debug\\cmTC_01c58.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_01c58.dir\\Debug\\cmTC_01c58.tlog\\cmTC_01c58.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kdk3bw\\cmTC_01c58.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.51
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/cmake/sdlcompilers.cmake:180 (check_c_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:875 (check_x86_source_compiles)"
+    checks:
+      - "Performing Test COMPILER_SUPPORTS_AVX512F"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-zlrzbf"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-zlrzbf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORTS_AVX512F"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-zlrzbf'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_8d577.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:04 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlrzbf\\cmTC_8d577.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_8d577.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlrzbf\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_8d577.dir\\Debug\\cmTC_8d577.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_8d577.dir\\Debug\\cmTC_8d577.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_8d577.dir\\Debug\\cmTC_8d577.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_AVX512F /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_8d577.dir\\Debug\\\\" /Fd"cmTC_8d577.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlrzbf\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D COMPILER_SUPPORTS_AVX512F /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_8d577.dir\\Debug\\\\" /Fd"cmTC_8d577.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlrzbf\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlrzbf\\Debug\\cmTC_8d577.exe" /INCREMENTAL /ILK:"cmTC_8d577.dir\\Debug\\cmTC_8d577.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-zlrzbf/Debug/cmTC_8d577.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-zlrzbf/Debug/cmTC_8d577.lib" /MACHINE:X64  /machine:x64 cmTC_8d577.dir\\Debug\\src.obj
+          cmTC_8d577.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlrzbf\\Debug\\cmTC_8d577.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_8d577.dir\\Debug\\cmTC_8d577.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_8d577.dir\\Debug\\cmTC_8d577.tlog\\cmTC_8d577.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zlrzbf\\cmTC_8d577.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.50
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckSymbolExists.cmake:163 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckSymbolExists.cmake:68 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "vendor/SDL/CMakeLists.txt:1116 (check_symbol_exists)"
+    checks:
+      - "Looking for _copysign"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-k4dp25"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-k4dp25"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "LIBC_HAS__COPYSIGN"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-k4dp25'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_0a548.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:04 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k4dp25\\cmTC_0a548.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_0a548.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k4dp25\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_0a548.dir\\Debug\\cmTC_0a548.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_0a548.dir\\Debug\\cmTC_0a548.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_0a548.dir\\Debug\\cmTC_0a548.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_0a548.dir\\Debug\\\\" /Fd"cmTC_0a548.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k4dp25\\CheckSymbolExists.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_0a548.dir\\Debug\\\\" /Fd"cmTC_0a548.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k4dp25\\CheckSymbolExists.c"
+          CheckSymbolExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k4dp25\\Debug\\cmTC_0a548.exe" /INCREMENTAL /ILK:"cmTC_0a548.dir\\Debug\\cmTC_0a548.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-k4dp25/Debug/cmTC_0a548.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-k4dp25/Debug/cmTC_0a548.lib" /MACHINE:X64  /machine:x64 cmTC_0a548.dir\\Debug\\CheckSymbolExists.obj
+          cmTC_0a548.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k4dp25\\Debug\\cmTC_0a548.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_0a548.dir\\Debug\\cmTC_0a548.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_0a548.dir\\Debug\\cmTC_0a548.tlog\\cmTC_0a548.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k4dp25\\cmTC_0a548.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.54
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckSymbolExists.cmake:163 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckSymbolExists.cmake:68 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "vendor/SDL/CMakeLists.txt:1116 (check_symbol_exists)"
+    checks:
+      - "Looking for _fseeki64"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-7umyb9"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-7umyb9"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "LIBC_HAS__FSEEKI64"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-7umyb9'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2e071.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:05 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7umyb9\\cmTC_2e071.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_2e071.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7umyb9\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_2e071.dir\\Debug\\cmTC_2e071.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_2e071.dir\\Debug\\cmTC_2e071.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_2e071.dir\\Debug\\cmTC_2e071.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_2e071.dir\\Debug\\\\" /Fd"cmTC_2e071.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7umyb9\\CheckSymbolExists.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_2e071.dir\\Debug\\\\" /Fd"cmTC_2e071.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7umyb9\\CheckSymbolExists.c"
+          CheckSymbolExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7umyb9\\Debug\\cmTC_2e071.exe" /INCREMENTAL /ILK:"cmTC_2e071.dir\\Debug\\cmTC_2e071.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-7umyb9/Debug/cmTC_2e071.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-7umyb9/Debug/cmTC_2e071.lib" /MACHINE:X64  /machine:x64 cmTC_2e071.dir\\Debug\\CheckSymbolExists.obj
+          cmTC_2e071.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7umyb9\\Debug\\cmTC_2e071.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_2e071.dir\\Debug\\cmTC_2e071.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_2e071.dir\\Debug\\cmTC_2e071.tlog\\cmTC_2e071.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7umyb9\\cmTC_2e071.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.53
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:2267 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_GAMEINPUT_H"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-v4zpny"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-v4zpny"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "HAVE_GAMEINPUT_H"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-v4zpny'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_76401.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:06 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v4zpny\\cmTC_76401.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_76401.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v4zpny\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_76401.dir\\Debug\\cmTC_76401.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_76401.dir\\Debug\\cmTC_76401.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_76401.dir\\Debug\\cmTC_76401.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D HAVE_GAMEINPUT_H /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_76401.dir\\Debug\\\\" /Fd"cmTC_76401.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v4zpny\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D HAVE_GAMEINPUT_H /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_76401.dir\\Debug\\\\" /Fd"cmTC_76401.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v4zpny\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v4zpny\\Debug\\cmTC_76401.exe" /INCREMENTAL /ILK:"cmTC_76401.dir\\Debug\\cmTC_76401.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-v4zpny/Debug/cmTC_76401.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-v4zpny/Debug/cmTC_76401.lib" /MACHINE:X64  /machine:x64 cmTC_76401.dir\\Debug\\src.obj
+          cmTC_76401.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v4zpny\\Debug\\cmTC_76401.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_76401.dir\\Debug\\cmTC_76401.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_76401.dir\\Debug\\cmTC_76401.tlog\\cmTC_76401.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v4zpny\\cmTC_76401.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.69
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "vendor/SDL/CMakeLists.txt:2273 (check_include_file)"
+    checks:
+      - "Looking for dxgi1_5.h"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-tyxl8s"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-tyxl8s"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "HAVE_DXGI1_5_H"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-tyxl8s'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e4508.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:07 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tyxl8s\\cmTC_e4508.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_e4508.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tyxl8s\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_e4508.dir\\Debug\\cmTC_e4508.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_e4508.dir\\Debug\\cmTC_e4508.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_e4508.dir\\Debug\\cmTC_e4508.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e4508.dir\\Debug\\\\" /Fd"cmTC_e4508.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tyxl8s\\CheckIncludeFile.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e4508.dir\\Debug\\\\" /Fd"cmTC_e4508.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tyxl8s\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tyxl8s\\Debug\\cmTC_e4508.exe" /INCREMENTAL /ILK:"cmTC_e4508.dir\\Debug\\cmTC_e4508.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-tyxl8s/Debug/cmTC_e4508.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-tyxl8s/Debug/cmTC_e4508.lib" /MACHINE:X64  /machine:x64 cmTC_e4508.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_e4508.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tyxl8s\\Debug\\cmTC_e4508.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_e4508.dir\\Debug\\cmTC_e4508.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_e4508.dir\\Debug\\cmTC_e4508.tlog\\cmTC_e4508.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tyxl8s\\cmTC_e4508.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.68
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckIncludeFile.cmake:99 (try_compile)"
+      - "vendor/SDL/CMakeLists.txt:2274 (check_include_file)"
+    checks:
+      - "Looking for dxgi1_6.h"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-cx83ww"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-cx83ww"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "HAVE_DXGI1_6_H"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-cx83ww'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_19331.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:08 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cx83ww\\cmTC_19331.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_19331.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cx83ww\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_19331.dir\\Debug\\cmTC_19331.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_19331.dir\\Debug\\cmTC_19331.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_19331.dir\\Debug\\cmTC_19331.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_19331.dir\\Debug\\\\" /Fd"cmTC_19331.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cx83ww\\CheckIncludeFile.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_19331.dir\\Debug\\\\" /Fd"cmTC_19331.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cx83ww\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cx83ww\\Debug\\cmTC_19331.exe" /INCREMENTAL /ILK:"cmTC_19331.dir\\Debug\\cmTC_19331.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-cx83ww/Debug/cmTC_19331.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-cx83ww/Debug/cmTC_19331.lib" /MACHINE:X64  /machine:x64 cmTC_19331.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_19331.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cx83ww\\Debug\\cmTC_19331.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_19331.dir\\Debug\\cmTC_19331.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_19331.dir\\Debug\\cmTC_19331.tlog\\cmTC_19331.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cx83ww\\cmTC_19331.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.69
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "vendor/SDL/CMakeLists.txt:2281 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_MFAPI_H"
+    directories:
+      source: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-ls9qjc"
+      binary: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-ls9qjc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/vendor/SDL/cmake"
+    buildResult:
+      variable: "HAVE_MFAPI_H"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-ls9qjc'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e7302.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild 縺ｮ繝舌・繧ｸ繝ｧ繝ｳ 17.14.23+b0019275e (.NET Framework)
+        2026/11/09 12:14:09 縺ｫ繝薙Ν繝峨ｒ髢句ｧ九＠縺ｾ縺励◆縲・
+        
+        繝弱・繝・1 荳翫・繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ls9qjc\\cmTC_e7302.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ)縲・
+        PrepareForBuild:
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_e7302.dir\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          讒矩\xc2\x80蛹門・蜉帙′譛牙柑縺ｫ縺ｪ縺｣縺ｦ縺・∪縺吶\xc2\x80ゅさ繝ｳ繝代う繝ｩ險ｺ譁ｭ縺ｮ譖ｸ蠑剰ｨｭ螳壹↓縺ｯ繧ｨ繝ｩ繝ｼ髫主ｱ､縺悟渚譏縺輔ｌ縺ｾ縺吶\xc2\x80りｩｳ邏ｰ縺ｫ縺､縺・※縺ｯ縲”ttps://aka.ms/cpp/structured-output 繧貞盾辣ｧ縺励※縺上□縺輔＞縲・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ls9qjc\\Debug\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          繝・ぅ繝ｬ繧ｯ繝医Μ "cmTC_e7302.dir\\Debug\\cmTC_e7302.tlog\\" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+        InitializeBuildStatus:
+          "AlwaysCreate" 縺梧欠螳壹＆繧後◆縺溘ａ "cmTC_e7302.dir\\Debug\\cmTC_e7302.tlog\\unsuccessfulbuild" 繧剃ｽ懈・縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_e7302.dir\\Debug\\cmTC_e7302.tlog\\unsuccessfulbuild" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D HAVE_MFAPI_H /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e7302.dir\\Debug\\\\" /Fd"cmTC_e7302.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ls9qjc\\src.c"
+          Microsoft(R) C/C++ Optimizing Compiler Version 19.44.35219 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _GNU_SOURCE=1 /D HAVE_MFAPI_H /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e7302.dir\\Debug\\\\" /Fd"cmTC_e7302.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ls9qjc\\src.c"
+          src.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ls9qjc\\Debug\\cmTC_e7302.exe" /INCREMENTAL /ILK:"cmTC_e7302.dir\\Debug\\cmTC_e7302.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-ls9qjc/Debug/cmTC_e7302.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/build/CMakeFiles/CMakeScratch/TryCompile-ls9qjc/Debug/cmTC_e7302.lib" /MACHINE:X64  /machine:x64 cmTC_e7302.dir\\Debug\\src.obj
+          cmTC_e7302.vcxproj -> G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ls9qjc\\Debug\\cmTC_e7302.exe
+        FinalizeBuildStatus:
+          繝輔ぃ繧､繝ｫ "cmTC_e7302.dir\\Debug\\cmTC_e7302.tlog\\unsuccessfulbuild" 繧貞炎髯､縺励※縺・∪縺吶\xc2\x80・
+          "cmTC_e7302.dir\\Debug\\cmTC_e7302.tlog\\cmTC_e7302.lastbuildstate" 縺ｮ繧ｿ繝・メ 繧ｿ繧ｹ繧ｯ繧貞ｮ溯｡後＠縺ｦ縺・∪縺吶\xc2\x80・
+        繝励Ο繧ｸ繧ｧ繧ｯ繝・"G:\\class\\GameCreator\\EX\\ReSlot SDL\\Dungeon_Escape_ReSlot_SDL\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ls9qjc\\cmTC_e7302.vcxproj" (譌｢螳壹・繧ｿ繝ｼ繧ｲ繝・ヨ) 縺ｮ繝薙Ν繝峨′螳御ｺ・＠縺ｾ縺励◆縲・
+        
+        繝薙Ν繝峨↓謌仙粥縺励∪縺励◆縲・
+            0 蛟九・隴ｦ蜻・
+            0 繧ｨ繝ｩ繝ｼ
+        
+        邨碁℃譎る俣 00:00:00.77
+        
+      exitCode: 0
+...
