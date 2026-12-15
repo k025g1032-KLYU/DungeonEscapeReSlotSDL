@@ -1,0 +1,38 @@
+﻿DUNGEON ESCAPE ReSlot
+Recorded At：2026/12/14 18:24:47
+Result：Escape Success
+
+========== FINAL STATUS ==========
+
+Hunger：50 / 100       HP：100 / 100
+ATK：5     Weapon ATK：0
+DEF：5     Armor DEF：0
+
+========== ADVENTURE RECORD ==========
+
+----------------------------------------
+[ESCAPE PHASE]
+
+You reached the dungeon exit.
+However, the Guardian blocks your path!
+Guardian HP: 80
+The Guardian patrols the room while watching both the player and the exit.
+
+Attempted a breakthrough. [Luck Check D100]
+D100 => 70
+Escape Advantage: +0
+
+You slipped through the Guardian's opening and reached the exit!
+
+Escaped from the dungeon!
+
+----------------------------------------
+[ESCAPE RESULT]
+
+Escaped from the dungeon!
+
+Final HP：100 / 100
+Final Hunger：50 / 100
+Total Turns：0
+
+========== ADVENTURE COMPLETE ==========
