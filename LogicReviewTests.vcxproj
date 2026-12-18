@@ -117,7 +117,7 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>vendor\SDL\Debug\SDL3.lib;Gdi32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>vendor\SDL\Debug\SDL3.lib;Gdi32.lib;Shell32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <GenerateDebugInformation>true</GenerateDebugInformation>
@@ -164,7 +164,7 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>vendor\SDL\Release\SDL3.lib;Gdi32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>vendor\SDL\Release\SDL3.lib;Gdi32.lib;Shell32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <GenerateDebugInformation>false</GenerateDebugInformation>
@@ -211,7 +211,7 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>vendor\SDL\MinSizeRel\SDL3.lib;Gdi32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>vendor\SDL\MinSizeRel\SDL3.lib;Gdi32.lib;Shell32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <GenerateDebugInformation>false</GenerateDebugInformation>
@@ -257,7 +257,7 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>vendor\SDL\RelWithDebInfo\SDL3.lib;Gdi32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>vendor\SDL\RelWithDebInfo\SDL3.lib;Gdi32.lib;Shell32.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <GenerateDebugInformation>true</GenerateDebugInformation>
@@ -354,8 +354,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\ResultScene.cpp" />
     <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\SceneManager.cpp" />
     <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\ScreenEffectController.cpp" />
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\Settings.cpp" />
     <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\TitleScene.cpp" />
     <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\UIResourceManager.cpp" />
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\UiText.cpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

@@ -30,8 +30,10 @@ set(OLD_GLOB
   "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/src/ResultScene.cpp"
   "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/src/SceneManager.cpp"
   "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/src/ScreenEffectController.cpp"
+  "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/src/Settings.cpp"
   "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/src/TitleScene.cpp"
   "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/src/UIResourceManager.cpp"
+  "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/src/UiText.cpp"
   "G:/class/GameCreator/EX/ReSlot SDL/Dungeon_Escape_ReSlot_SDL/src/main.cpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")

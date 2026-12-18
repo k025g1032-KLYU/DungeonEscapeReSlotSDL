@@ -76,10 +76,16 @@
     <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\ScreenEffectController.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\Settings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\TitleScene.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\UIResourceManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\UiText.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="G:\class\GameCreator\EX\ReSlot SDL\Dungeon_Escape_ReSlot_SDL\src\main.cpp">

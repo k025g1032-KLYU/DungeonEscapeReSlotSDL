@@ -1,4 +1,4 @@
-LogicReview 27 0.00537758
-Config 28 0.00170731
-Adapter 23 0.0960982
+LogicReview 37 0.00446996
+Config 38 0.000901521
+Adapter 33 0.072173
 ---
